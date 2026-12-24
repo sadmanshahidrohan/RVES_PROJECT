@@ -1,0 +1,5 @@
+As a rural woman, I want to sell handmade products, so that I can reach more buyers.
+
+Seller can add a product with its price
+The product appears in the list
+A customer can order it
