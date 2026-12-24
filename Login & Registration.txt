@@ -1,0 +1,25 @@
+Card ID: CARD-01
+
+Title: User Registration and Login
+
+Assigned Member: Rafi
+
+Details: US-01 · High · 20–26 Nov · FR 1.1–1.3
+
+Description:
+Develop registration and login with role-based access and notifications.
+
+Tasks:
+
+Create registration and login interfaces.
+Validate mobile number and PIN.
+Show features according to user role.
+Notify users about bookings, orders and approvals.
+
+Definition of Done:
+
+A valid mobile number and PIN open the dashboard.
+A wrong PIN shows an error message.
+Each user sees only the features for their role.
+Users are notified about bookings, orders and approvals.
+The feature is tested before submission.

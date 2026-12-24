@@ -1,0 +1,23 @@
+Card ID: CARD-04
+
+Title: Equipment Rental
+
+Assigned Member: Rafi
+
+Details: US-04 · High · 12–20 Dec · FR 2.3
+
+Description:
+Develop farming equipment rental so farmers do not need to buy it.
+
+Tasks:
+
+Display equipment price and schedule.
+Create a booking interface.
+Block overlapping bookings.
+
+Definition of Done:
+
+Price and schedule are shown.
+The farmer can book an available date.
+Double booking is not allowed.
+The feature is tested before submission.

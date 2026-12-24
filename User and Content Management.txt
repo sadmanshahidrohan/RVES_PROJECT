@@ -1,0 +1,23 @@
+Card ID: CARD-14
+
+Title: User and Content Management
+
+Assigned Member: Rohan
+
+Details: US-14 · High · 8–14 Dec · FR 6.2
+
+Description:
+Develop user and content administration to keep the platform safe.
+
+Tasks:
+
+Create an admin page for users and content.
+Add approve, edit and block actions.
+Restrict access to admins.
+
+Definition of Done:
+
+The admin can view users and content.
+The admin can approve, edit or block.
+Non-admin users cannot open the admin page.
+The feature is tested before submission.

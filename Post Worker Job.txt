@@ -1,0 +1,24 @@
+Card ID: CARD-02
+
+Title: Post Worker Job
+
+Assigned Member: Rafi
+
+Details: US-02 · High · 27 Nov–3 Dec · FR 2.1
+
+Description:
+Develop job posting so farmers can finish seasonal work on time.
+
+Tasks:
+
+Create a job posting form.
+Add date, location and wage fields.
+Validate required fields.
+Display the published post.
+
+Definition of Done:
+
+The farmer can enter date, location and wage.
+The post shows date, location and wage.
+Empty required fields show an error.
+The feature is tested before submission.
