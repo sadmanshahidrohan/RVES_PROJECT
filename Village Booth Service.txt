@@ -1,0 +1,5 @@
+As a booth volunteer, I want to perform a service for a villager, so that people without smartphones are included.
+
+Volunteer records the villager's consent first
+Volunteer can complete a service for the villager
+The transaction is recorded
