@@ -1,0 +1,23 @@
+Card ID: CARD-03
+
+Title: Worker Profile and Job Requests
+
+Assigned Member: Rafi
+
+Details: US-03 · High · 4–11 Dec · FR 2.2
+
+Description:
+Develop worker profiles and job requests so workers can get work directly.
+
+Tasks:
+
+Create a profile form for skills and availability.
+Add profiles to search.
+Add accept and reject options for requests.
+
+Definition of Done:
+
+The worker can save skills and availability.
+The profile appears in search.
+The worker can accept or reject a request.
+The feature is tested before submission.
